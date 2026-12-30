@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.ChronoPawn" parent="android:Theme.Material.NoActionBar" />
+</resources>

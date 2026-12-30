@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">时光当铺</string>
+    <string name="notification_channel_name">专注蒸馏计时</string>
+    <string name="notification_channel_desc">显示当前离线专注会话的剩余时间</string>
+    <string name="accessibility_service_label">时光当铺 · 应用专注拦截</string>
+    <string name="accessibility_service_desc">仅在本地比对前台切换的应用包名，用于执行专注/日程/配额拦截。强制关闭屏幕内容读取，绝不联网。</string>
+</resources>
